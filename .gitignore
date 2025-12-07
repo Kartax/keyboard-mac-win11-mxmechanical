@@ -1,0 +1,7 @@
+# Build artifacts (installers)
+*.msi
+*.exe
+amd64/
+i386/
+ia64/
+wow64/
